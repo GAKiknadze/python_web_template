@@ -16,7 +16,7 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "alembic>=1.18.3",
+    "alembic>=1.18.4",
     "pre-commit>=4.0.1",
     "ruff>=0.14.10",
 ]
